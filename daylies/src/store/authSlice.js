@@ -1,8 +1,12 @@
 import { createSlice } from "@reduxjs/toolkit";
+import { getSessionUser } from "../api/auth";
+
+
+const sessionUser = getSessionUser();
 
 const initialState = {
-  isAuthenticated: false,
-  user: null,
+  isAuthenticated: Boolean(sessionUser),
+  user: sessionUser,
 };
 
 const authSlice = createSlice({
