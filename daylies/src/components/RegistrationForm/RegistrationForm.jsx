@@ -1,11 +1,10 @@
 import { useDispatch } from "react-redux";
 import { Link, useNavigate } from "react-router-dom";
-import { Formik, Form } from "formik";
+import { Formik, Form, Field, ErrorMessage } from "formik";
 import * as Yup from "yup";
 import toast from "react-hot-toast";
 import { setUser } from "../../store/authSlice";
 import { register } from "../../api/auth";
-// import FormField from "../AuthForm/FormField";
 import style from "../RegistrationForm/RegistrationForm.module.css";
 
 const schema = Yup.object({
@@ -44,37 +43,77 @@ export default function RegistrationForm() {
         validationSchema={schema}
         onSubmit={handleSubmit}
       >
-        <Form className={style.form} noValidate>
-          <FormField
-            label="Ім'я та Прізвище*"
-            name="name"
-            type="text"
-            placeholder="Ваше ім'я та прізвище"
-          />
-          <FormField
-            label="Пошта*"
-            name="email"
-            type="email"
-            placeholder="hello@podorozhnyky.ua"
-          />
-          <FormField
-            label="Пароль*"
-            name="password"
-            type="password"
-            placeholder="********"
-          />
+        {({ errors, touched }) => (
+          <Form className={style.form} noValidate>
+            <label className={style.field}>
+              <span className={style.label}>Ім'я та Прізвище*</span>
+              <Field
+                name="name"
+                type="text"
+                placeholder="Ваше ім'я та прізвище"
+                className={
+                  errors.name && touched.name
+                    ? `${style.input} ${style.inputError}`
+                    : style.input
+                }
+              />
+              <ErrorMessage
+                name="name"
+                component="span"
+                className={style.error}
+              />
+            </label>
 
-          <button className={style.submit} type="submit">
-            Зареєструватись
-          </button>
+            <label className={style.field}>
+              <span className={style.label}>Пошта*</span>
+              <Field
+                name="email"
+                type="email"
+                placeholder="hello@podorozhnyky.ua"
+                className={
+                  errors.email && touched.email
+                    ? `${style.input} ${style.inputError}`
+                    : style.input
+                }
+              />
+              <ErrorMessage
+                name="email"
+                component="span"
+                className={style.error}
+              />
+            </label>
 
-          <p className={style.switch}>
-            Вже є аккаунт?{" "}
-            <Link to="/auth/login" className={style.switchLink}>
-              Авторизуватись
-            </Link>
-          </p>
-        </Form>
+            <label className={style.field}>
+              <span className={style.label}>Пароль*</span>
+              <Field
+                name="password"
+                type="password"
+                placeholder="********"
+                className={
+                  errors.password && touched.password
+                    ? `${style.input} ${style.inputError}`
+                    : style.input
+                }
+              />
+              <ErrorMessage
+                name="password"
+                component="span"
+                className={style.error}
+              />
+            </label>
+
+            <button className={style.submit} type="submit">
+              Зареєструватись
+            </button>
+
+            <p className={style.switch}>
+              Вже є аккаунт?{" "}
+              <Link to="/auth/login" className={style.switchLink}>
+                Авторизуватись
+              </Link>
+            </p>
+          </Form>
+        )}
       </Formik>
     </div>
   );

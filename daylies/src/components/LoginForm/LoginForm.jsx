@@ -1,6 +1,6 @@
 import { useDispatch } from "react-redux";
 import { Link, useNavigate } from "react-router-dom";
-import { Formik, Form } from "formik";
+import { Formik, Form, Field, ErrorMessage } from "formik";
 import * as Yup from "yup";
 import toast from "react-hot-toast";
 import { setUser } from "../../store/authSlice";
@@ -39,31 +39,59 @@ export default function LoginForm() {
         validationSchema={schema}
         onSubmit={handleSubmit}
       >
-        <Form className={style.form} noValidate>
-          <FormField
-            label="Пошта*"
-            name="email"
-            type="email"
-            placeholder="hello@podorozhnyky.ua"
-          />
-          <FormField
-            label="Пароль*"
-            name="password"
-            type="password"
-            placeholder="********"
-          />
+        {({ errors, touched }) => (
+          <Form className={style.form} noValidate>
+            <label className={style.field}>
+              <span className={style.label}>Пошта*</span>
+              <Field
+                name="email"
+                type="email"
+                placeholder="hello@podorozhnyky.ua"
+                className={
+                  errors.email && touched.email
+                    ? `${style.input} ${style.inputError}`
+                    : style.input
+                }
+              />
+              <ErrorMessage
+                name="email"
+                component="span"
+                className={style.error}
+              />
+            </label>
 
-          <button className={style.submit} type="submit">
-            Увійти
-          </button>
+            <label className={style.field}>
+              <span className={style.label}>Пароль*</span>
+              <Field
+                name="password"
+                type="password"
+                placeholder="********"
+                className={
+                  errors.password && touched.password
+                    ? `${style.input} ${style.inputError}`
+                    : style.input
+                }
+              />
+              <ErrorMessage
+                name="password"
+                component="span"
+                className={style.error}
+              />
+            </label>
 
-          <p className={style.switch}>
-            Немає аккаунту?{" "}
-            <Link to="/auth/register" className={style.switchLink}>
-              Зареєструватись
-            </Link>
-          </p>
-        </Form>
+            <button className={style.submit} type="submit">
+              Увійти
+            </button>
+
+            <p className={style.switch}>
+              Немає аккаунту?{" "}
+              <Link to="/auth/register" className={style.switchLink}>
+                Зареєструватись
+              </Link>
+            </p>
+            <p className={style.copyright}>© 2025 Щоденці</p>
+          </Form>
+        )}
       </Formik>
     </div>
   );
