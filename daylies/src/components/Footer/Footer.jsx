@@ -8,21 +8,46 @@ import style from "./Footer.module.css";
 export default function Footer() {
   return (
     <>
-      <Footer className={style.footer}>
+      <footer className={style.footer}>
         <div className="container">
-          <NavLink to="/" end className={style.footerLogo}>
-            <BsBookmark />
-            <span>Щоденці</span>
-                  </NavLink>
-                  <div className={style.footerSocial}>
-                      <a href="https://www.facebook.com/" target="_blank"><FaFacebook /></a>
-                      <a href="https://www.instagram.com/" target="_blank"><FaInstagram /></a>
-                      <a href="https://x.com/" target="_blank"><FaXTwitter /></a>
-                      <a href="https://www.youtube.com/" target="_blank"><IoLogoYoutube /></a>
-                  </div>
+          <div className={style.box}>
+            <NavLink to="/" end className={style.footerLogo}>
+              <BsBookmark />
+              <span>Щоденці</span>
+            </NavLink>
+            <div className={style.footerSocial}>
+              <a href="https://www.facebook.com/" target="_blank">
+                <FaFacebook />
+              </a>
+              <a href="https://www.instagram.com/" target="_blank">
+                <FaInstagram />
+              </a>
+              <a href="https://x.com/" target="_blank">
+                <FaXTwitter />
+              </a>
+              <a href="https://www.youtube.com/" target="_blank">
+                <IoLogoYoutube />
+              </a>
+            </div>
 
+            <nav className={style.footerNav}>
+              <NavLink to="/" end className={style.footerNavLink}>
+                Головна
+              </NavLink>
+              <NavLink to="/articles" className={style.footerNavLink}>
+                Статті
+              </NavLink>
+              <NavLink to="/authors" className={style.footerNavLink}>
+                Щоденці
+              </NavLink>
+            </nav>
+          </div>
+          <div className={style.footerLine}></div>
+          <p className={style.footerCopyrigting}>
+            &#169; 2025 Щоденці. Усі права захищені.
+          </p>
         </div>
-      </Footer>
+      </footer>
     </>
   );
 }

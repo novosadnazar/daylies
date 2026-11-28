@@ -112,6 +112,7 @@ export default function RegistrationForm() {
                 Авторизуватись
               </Link>
             </p>
+             <p className={style.copyright}>&#169; 2025 Щоденці</p>
           </Form>
         )}
       </Formik>
