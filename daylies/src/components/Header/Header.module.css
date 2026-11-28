@@ -1,0 +1,162 @@
+
+
+.headerInner {
+  max-width: 1280px;
+  height: 100%;
+  margin: 0 auto;
+  padding: 0 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.headerLogo {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 18px;
+  font-weight: 700;
+  color: #141416;
+  text-decoration: none;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.headerLogo svg {
+  font-size: 16px;
+  color: #141416;
+  flex-shrink: 0;
+}
+
+.headerRight {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.headerNav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.headerLink {
+  font-size: 14px;
+  font-weight: 400;
+  color: #4b4952;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.headerLink:hover,
+.activeLink {
+  color: #7c3aed;
+  font-weight: 500;
+}
+
+/* Група кнопок "Вхід" та "Реєстрація" */
+.authGroup {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.authBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 36px;
+  padding: 0 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.loginBtn {
+  background-color: #ecebef;
+  color: #1c1b20;
+}
+
+.loginBtn:hover {
+  background-color: #e1dfe6;
+}
+
+.registerBtn {
+  background-color: #7c3aed;
+  color: #ffffff;
+}
+
+.registerBtn:hover {
+  background-color: #6d28d9;
+}
+
+.activeAuth {
+  box-shadow: 0 0 0 2px rgba(124, 58, 237, 0.35);
+}
+
+/* Стан авторизованого користувача */
+.userBlock {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.userName {
+  font-size: 14px;
+  font-weight: 500;
+  color: #141416;
+  white-space: nowrap;
+}
+
+.logoutBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 8px;
+  background-color: #ecebef;
+  color: #141416;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.logoutBtn:hover {
+  background-color: #e1dfe6;
+  color: #7c3aed;
+}
+
+@media (max-width: 768px) {
+  .headerInner {
+    padding: 0 16px;
+    gap: 12px;
+  }
+
+  .headerRight {
+    gap: 14px;
+  }
+
+  .headerNav {
+    gap: 14px;
+  }
+
+  .authBtn {
+    padding: 0 12px;
+    font-size: 13px;
+  }
+}

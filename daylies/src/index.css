@@ -15,6 +15,7 @@ body {
   min-height: 100vh;
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
+   background-color: #FBF5FF;
 }
 
 img,
@@ -59,6 +60,8 @@ h6 {
   font-size: inherit;
   font-weight: inherit;
 }
+
+
 
 .container {
   max-width: 1440px;
