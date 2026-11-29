@@ -100,3 +100,9 @@
     letter-spacing: -0.48px;
   }
 }
+
+
+.moreBtn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

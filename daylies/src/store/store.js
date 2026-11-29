@@ -1,12 +1,16 @@
+
+
 import { configureStore } from "@reduxjs/toolkit";
 import authReducer from "./authSlice";
 import articlesReducer from "./articlesSlice";
+import catalogReducer from "./catalogSlice";
 import savedReducer, { persistSaved } from "./savedSlice";
 
 export const store = configureStore({
   reducer: {
     auth: authReducer,
     articles: articlesReducer,
+    catalog: catalogReducer,
     saved: savedReducer,
   },
 });

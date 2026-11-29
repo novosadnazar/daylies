@@ -1,3 +1,6 @@
+
+
+
 import { useDispatch, useSelector } from "react-redux";
 import { useNavigate } from "react-router-dom";
 import { BsBookmark, BsBookmarkFill } from "react-icons/bs";
@@ -19,7 +22,7 @@ export default function HabitsCard({ article }) {
   const handleView = () => navigate(`/articles/${article.id}`);
 
   const handleSave = () => {
-
+   
     if (!isAuthenticated) {
       toast.error("Увійдіть, щоб зберегти статтю");
       navigate("/auth/login");
@@ -30,7 +33,7 @@ export default function HabitsCard({ article }) {
   };
 
   return (
-    <li className={style.card}>
+    <article className={style.card}>
       <img
         src={article.image}
         alt={article.title}
@@ -69,6 +72,6 @@ export default function HabitsCard({ article }) {
           </button>
         </div>
       </div>
-    </li>
+    </article>
   );
 }

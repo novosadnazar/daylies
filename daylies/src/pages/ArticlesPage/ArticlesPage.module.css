@@ -1,0 +1,154 @@
+
+
+.articles {
+  padding: 64px 48px;
+  font-family: "Inter", sans-serif;
+}
+
+
+.articles > div {
+  padding-inline: 16px;
+}
+
+.title {
+  margin-bottom: 24px;
+  text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 120%;
+  letter-spacing: -0.02em;
+  color: #000;
+}
+
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 8px;
+  margin: 0 auto 32px;
+  list-style: none;
+}
+
+.filterBtn {
+  padding: 6px 8px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background-color: transparent;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 150%;
+  color: #000;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.filterBtn:hover,
+.filterBtn:focus-visible {
+  border-color: #9a00ff;
+}
+
+.filterBtnActive {
+  background-color: #ecf0e6;
+}
+
+.status {
+  padding-block: 24px;
+  text-align: center;
+  color: #000;
+}
+
+
+.moreBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  margin: 32px auto 0;
+  padding: 8px 12px;
+  border: 1px solid #9a00ff;
+  border-radius: 8px;
+  background-color: #9a00ff;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 150%;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.moreBtn:hover,
+.moreBtn:focus-visible {
+  border-color: #8000ff;
+  background-color: #8000ff;
+}
+
+
+.moreBtn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+
+@media (min-width: 375px) {
+  .articles {
+    padding-block: 40px 48px;
+  }
+
+  .articles > div {
+    padding-inline: 20px;
+  }
+}
+
+
+@media (min-width: 768px) {
+  .articles {
+    padding-block: 48px 56px;
+  }
+
+  .articles > div {
+    padding-inline: 32px;
+  }
+
+  .title {
+    margin-bottom: 32px;
+    font-size: 40px;
+  }
+
+  .filters {
+    max-width: 640px;
+    margin-bottom: 40px;
+  }
+
+  .moreBtn {
+    margin-top: 40px;
+    padding: 10px 14px;
+    font-size: 18px;
+  }
+}
+
+
+@media (min-width: 1440px) {
+  .articles {
+    padding-block: 64px;
+  }
+
+  .articles > div {
+    padding-inline: 64px;
+  }
+
+  .title {
+    margin-bottom: 40px;
+    font-size: 52px;
+    letter-spacing: -0.52px;
+  }
+
+  .filters {
+    max-width: 720px;
+    gap: 4px 12px;
+  }
+
+  .filterBtn {
+    font-size: 16px;
+  }
+}
