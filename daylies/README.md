@@ -1,16 +1,103 @@
-# React + Vite
+# 🌿 Щоденці (Daylies)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-593D88?style=for-the-badge&logo=redux&logoColor=white)
+![CSS Modules](https://img.shields.io/badge/CSS_Modules-000000?style=for-the-badge&logo=css3&logoColor=white)
+![Formik & Yup](https://img.shields.io/badge/Formik_%26_Yup-172B4D?style=for-the-badge&logo=formik&logoColor=white)
 
-Currently, two official plugins are available:
+> **«Маленькі кроки — великі зміни»**  
+> **Щоденці** — це багатосторінкова вебплатформа та спільнота корисних звичок, де користувачі можуть читати історії про саморозвиток, ділитися власним досвідом, стежити за авторами та зберігати улюблені статті у власному профілі.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 📌 Про проєкт та задачу, яку він вирішує
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Формування корисних звичок потребує регулярної мотивації, практичних порад і підтримки однодумців. **«Щоденці»** об'єднує читачів і авторів в одному зручному просторі та вирішує такі задачі:
 
-## Expanding the ESLint configuration
+- 📖 **Доступ до практичного досвіду:** зручний каталог статей і життєвих історій про впровадження корисних звичок.
+- 🔖 **Персональна добірка:** можливість зберігати важливі матеріали до розділу *«Збережені статті»* в особистому кабінеті.
+- ✍️ **Публікація власних історій:** простий інструмент для створення та поширення власних статей серед спільноти.
+- 👥 **Знайомство з авторами:** перегляд профілів інших учасників спільноти та їхніх публікацій.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## ✨ Основний функціонал
+
+- **Головна сторінка (`/`)** — презентаційний блок (*Hero*), переваги платформи (*About*), добірка популярних статей із пагінацією (*Popular*), список активних авторів (*OurAuthors*) та заклик до приєднання (*Join*).
+- **Каталог статей (`/articles`)** — перегляд усіх публікацій із поступовим підвантаженням карток (*«Показати ще»*) та збереженням в обране.
+- **Сторінка історії (`/articles/[articleId]`)** — детальний перегляд статті (обкладинка, автор, дата публікації, повний текст), додавання в збережені та блок рекомендацій.
+- **Щоденці / Автори (`/authors` та `/authors/[authorId]`)** — перелік зареєстрованих авторів із пагінацією та публічні сторінки авторів із їхніми статтями.
+- **Авторизація та реєстрація (`/auth/login`, `/auth/register`)** — форми входу та створення акаунта з клієнтською валідацією та сповіщеннями.
+- **Особистий кабінет (`/profile`)** — інформація про користувача та перемикання між вкладками **«Збережені статті»** і **«Мої статті»**.
+- **Створення статті (`/new-article`)** — захищений маршрут для публікації нової історії (завантаження обкладинки, заголовок, категорія, текст статті, валідація полів).
+- **Адаптивний інтерфейс** — *Mobile First* верстка (гумова від `320px`, адаптивні точки перелому `375px`, `768px`, `1440px`) з інтерактивним мобільним бургер-меню.
+
+---
+
+## 🛠 Використані технології
+
+- **Core:** React, Vite / Next.js 15 (App Router)
+- **Стейт-менеджмент:** Redux Toolkit
+- **Форми та валідація:** Formik, Yup
+- **Стилізація:** CSS Modules (`min-width` Mobile First), `modern-normalize`
+- **UI та сповіщення:** `react-icons`, `react-hot-toast`
+- **Якість коду:** Prettier, ESLint
+
+---
+
+## 📂 Структура проєкту
+
+```text
+daylies/
+├── public/                 # Статичні файли, фавікон та мок-дані
+├── src/
+│   ├── api/                # Запити до бекенду (статті, авторизація, автори)
+│   ├── assets/             # Зображення, шрифти, іконки
+│   ├── components/         # Перевикористовувані компоненти (Header, Footer, Cards, Modals, Forms)
+│   ├── pages/              # Сторінки додатку (Home, Articles, Story, Authors, Profile, Auth, NewArticle)
+│   ├── store/              # Redux store, слайси та селектори
+│   ├── index.css           # Глобальні стилі та змінні
+│   └── main.jsx            # Точка входу в додаток
+├── package.json
+└── README.md
+```
+
+---
+
+## 🚀 Як запустити проєкт локально
+
+1. **Клонуйте репозиторій:**
+   ```bash
+   git clone https://github.com/<ваш-нікнейм>/daylies.git
+   cd daylies
+   ```
+
+2. **Встановіть залежності:**
+   ```bash
+   npm install
+   ```
+
+3. **Налаштуйте змінні середовища (за потреби):**
+   Створіть файл `.env` у корені проєкту та додайте посилання на API:
+   ```env
+   VITE_API_URL=https://your-api-url.com
+   ```
+
+4. **Запустіть сервер для розробки:**
+   ```bash
+   npm run dev
+   ```
+   Відкрийте у браузері адресу, вказану в терміналі (зазвичай `http://localhost:5173`).
+
+5. **Збірка для продакшену:**
+   ```bash
+   npm run build
+   ```
+
+---
+
+## ℹ️ Додаткова інформація
+
+- Для всіх інтерактивних елементів реалізовано `hover`-ефекти та зміну курсору відповідно до UI Kit.
+- Під час асинхронних запитів відображаються індикатори завантаження, а помилки обробляються через toast-повідомлення та модальні вікна підтвердження (`ConfirmModal`).
+- **© 2025 Щоденці. Усі права захищені.**
