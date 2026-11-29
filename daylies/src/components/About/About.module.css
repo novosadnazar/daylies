@@ -1,0 +1,191 @@
+
+
+.about {
+  padding-block: 32px;
+  font-family: "Inter", sans-serif;
+  color: #000;
+}
+
+
+.about > div {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  row-gap: 16px;
+  padding-inline: 16px;
+}
+
+.aboutTitle {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 120%;
+  letter-spacing: -0.02em;
+  color: #000;
+}
+
+
+.box {
+  display: grid;
+  justify-items: start;
+  row-gap: 24px;
+}
+
+.aboutText {
+  max-width: 640px;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 150%;
+  color: #000;
+}
+
+
+.aboutList {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 32px;
+  list-style: none;
+}
+
+.aboutItem {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+
+.icons {
+  display: block;
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  margin-bottom: 4px;
+}
+
+.aboutSubtitle {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 140%;
+  letter-spacing: -0.01em;
+  color: #000;
+}
+
+.aboutDescription {
+  max-width: 308px;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 150%;
+  color: #000;
+}
+
+
+@media (min-width: 375px) {
+  .about {
+    padding-block: 40px;
+  }
+
+  .about > div {
+    padding-inline: 20px;
+  }
+
+  .aboutTitle {
+    font-size: 32px;
+  }
+
+  .aboutSubtitle {
+    font-size: 20px;
+  }
+}
+
+
+@media (min-width: 768px) {
+  .about {
+    padding-block: 48px;
+  }
+
+  .about > div {
+    row-gap: 24px;
+    padding-inline: 32px;
+  }
+
+  .aboutTitle {
+    font-size: 40px;
+  }
+
+ 
+  .aboutTitle br {
+    display: none;
+  }
+
+  .box {
+    row-gap: 32px;
+  }
+
+  .aboutText {
+    font-size: 18px;
+  }
+
+  
+  .aboutList {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px;
+  }
+
+  .aboutSubtitle {
+    font-size: 22px;
+  }
+
+  .aboutDescription {
+    max-width: none;
+  }
+}
+
+
+@media (min-width: 1440px) {
+  .about {
+    padding-block: 64px;
+  }
+
+
+  .about > div {
+    grid-template-columns: minmax(0, 1fr) 640px;
+    align-items: start;
+    column-gap: 48px;
+    padding-inline: 112px;
+  }
+
+  .aboutTitle {
+    font-size: 52px;
+    letter-spacing: -0.52px;
+  }
+
+
+  .aboutTitle br {
+    display: inline;
+  }
+
+  .box {
+    justify-self: end;
+    width: 100%;
+  }
+
+  .aboutText {
+    font-size: 20px;
+  }
+
+  .aboutList {
+    gap: 24px;
+  }
+
+  .icons {
+    margin-bottom: 12px;
+  }
+
+  .aboutSubtitle {
+    font-size: 26px;
+    letter-spacing: -0.26px;
+  }
+
+  .aboutDescription {
+    max-width: 308px;
+    font-size: 18px;
+  }
+}

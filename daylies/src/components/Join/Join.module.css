@@ -1,0 +1,146 @@
+
+.join {
+  padding: 32px 16px;
+  font-family: "Inter", sans-serif;
+}
+
+
+.joinBcg {
+  --overlay: linear-gradient(
+    rgba(24, 10, 48, 0.6),
+    rgba(24, 10, 48, 0.6)
+  );
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  width: 100%;
+  max-width: 1312px;
+  margin-inline: auto;
+  padding: 32px 20px;
+  border-radius: 24px;
+  background: var(--overlay), url("../../assets/images/join.webp") center / cover
+    no-repeat;
+}
+
+.joinTitle {
+  max-width: 760px;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 120%;
+  letter-spacing: -0.02em;
+  color: #fff;
+}
+
+.joinSubtitle {
+  max-width: 723px;
+  margin-top: 16px;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 150%;
+  color: #fff;
+}
+
+
+.joinBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  gap: 8px;
+  margin-top: 28px;
+  padding: 12px 16px;
+  border: 1px solid #9a00ff;
+  border-radius: 8px;
+  background: #9a00ff;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 150%;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.joinBtn:hover,
+.joinBtn:focus-visible {
+  border-color: #8000ff;
+  background: #8000ff;
+}
+
+
+@media (min-width: 375px) {
+  .join {
+    padding: 40px 20px;
+  }
+
+  .joinBcg {
+    padding: 40px 20px;
+  }
+
+  .joinSubtitle {
+    margin-top: 20px;
+  }
+}
+
+
+@media (min-width: 768px) {
+  .join {
+    padding: 48px 32px;
+  }
+
+  .joinBcg {
+    --overlay: linear-gradient(
+      90deg,
+      rgba(24, 10, 48, 0.85) 0%,
+      rgba(24, 10, 48, 0.55) 70%,
+      rgba(24, 10, 48, 0.35) 100%
+    );
+
+    padding: 48px 32px;
+    border-radius: 20px;
+  }
+
+  .joinTitle {
+    font-size: 36px;
+  }
+
+  .joinSubtitle {
+    font-size: 18px;
+  }
+
+  
+  .joinBtn {
+    align-self: flex-start;
+    margin-top: 32px;
+    padding: 8px 16px;
+    font-size: 18px;
+  }
+}
+
+
+@media (min-width: 1440px) {
+  .join {
+    padding: 64px;
+  }
+
+  .joinBcg {
+    min-height: 436px;
+    padding: 64px;
+    border-radius: 16px;
+  }
+
+  .joinTitle {
+    font-size: 48px;
+    letter-spacing: -0.48px;
+  }
+
+  .joinSubtitle {
+    margin-top: 24px;
+    font-size: 20px;
+  }
+
+  .joinBtn {
+    padding: 6px 12px;
+  }
+}

@@ -1,80 +1,201 @@
+
+
 .footer {
-  padding: 80px 64px;
-  background-color: #F1DEFF;
-  
+  padding-block: 32px;
+  background-color: #f1deff;
 }
 
-.box{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    
+
+.footer > div {
+  padding-inline: 16px;
+}
+
+
+.box {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: center;
+  row-gap: 24px;
 }
 
 .footerLogo {
   display: flex;
   align-items: center;
   gap: 3px;
-  color:  #000;
-font-family: "Sora";
-font-size: 20px;
-font-weight: 700;
-line-height: 130%;
-letter-spacing: -0.2px;
-margin-right: 468px;
+  font-family: "Sora", sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 130%;
+  letter-spacing: -0.2px;
+  color: #000;
 }
 
 .footerSocial {
-  justify-content: center;
   display: flex;
   align-items: center;
-  gap: 12px;
-  margin-right: 321px;
+  justify-content: center;
+  gap: 20px;
+  font-size: 24px;
+  color: #000;
 }
 
+.footerSocial a {
+  display: flex;
+  color: inherit;
+  transition: color 0.2s ease;
+}
+
+.footerSocial a:hover {
+  color: #8000ff;
+}
 
 .footerNav {
   display: flex;
+  flex-direction: column;
   align-items: center;
-  gap: 32px;
-  justify-content: end;
-  margin-top: 24px;
-}
-
-.footerLine {
-  margin-top: 24px;
-  height: 1px;
-  background-color: #D9D7DE;
-  margin-bottom: 32px;
+  gap: 8px;
 }
 
 .footerNavLink {
-  font-family: "Inter";
-  font-size: 18px;
+  padding: 8px;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
   font-weight: 400;
   line-height: 150%;
   color: #000;
-  padding: 8px;
 }
 
 .footerNavLink:hover {
-  border-radius:  8px;
+  border-radius: 8px;
   border: 1px solid #000;
 }
 
 .footerNavLink:focus {
-  border-radius:  8px;
+  border-radius: 8px;
   border: 1px solid #000;
-  background-color: #D8D8D8;
+  background-color: #d8d8d8;
 }
 
-.footerCopyrigting{
-  color:  #000;
-font-family: "Inter";
-font-size:  16px;
-font-weight: 400;
-line-height: 150%;
-display: flex;
-justify-content: center;
-align-items: center;
+.footerLine {
+  height: 1px;
+  margin-block: 24px;
+  background-color: #d9d7de;
+}
+
+.footerCopyrigting {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-family: "Inter", sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 150%;
+  color: #000;
+}
+
+
+@media (min-width: 375px) {
+  .footer {
+    padding-block: 40px;
+  }
+
+  .footer > div {
+    padding-inline: 20px;
+  }
+
+  .box {
+    row-gap: 28px;
+  }
+
+  .footerLogo {
+    font-size: 20px;
+  }
+
+  .footerNav {
+    gap: 12px;
+  }
+}
+
+
+@media (min-width: 768px) {
+  .footer {
+    padding-block: 40px 48px;
+  }
+
+  .footer > div {
+    padding-inline: 32px;
+  }
+
+ 
+  .box {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      "logo social"
+      "nav nav";
+    row-gap: 20px;
+  }
+
+  .footerLogo {
+    grid-area: logo;
+    justify-self: start;
+  }
+
+  .footerSocial {
+    grid-area: social;
+    justify-self: end;
+    gap: 12px;
+    font-size: 20px;
+  }
+
+  .footerNav {
+    grid-area: nav;
+    flex-direction: row;
+    justify-content: center;
+    gap: 16px;
+  }
+
+  .footerLine {
+    margin-block: 20px 24px;
+  }
+
+  .footerCopyrigting {
+    font-size: 12px;
+  }
+}
+
+
+@media (min-width: 1440px) {
+  .footer {
+    padding-block: 80px;
+  }
+
+  .footer > div {
+    padding-inline: 64px;
+  }
+
+ 
+  .box {
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    grid-template-areas: "logo social nav";
+    align-items: center;
+    row-gap: 0;
+  }
+
+  .footerNav {
+    justify-self: end;
+    gap: 32px;
+  }
+
+  .footerNavLink {
+    font-size: 18px;
+  }
+
+  .footerLine {
+    margin-block: 24px 32px;
+  }
+
+  .footerCopyrigting {
+    font-size: 16px;
+  }
 }
