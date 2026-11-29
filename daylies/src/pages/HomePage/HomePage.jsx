@@ -1,5 +1,6 @@
 import Hero from "../../components/Hero/Hero";
 import About from "../../components/About/About";
+import Popular from "../../components/Popular/Popular";
 
 import Join from "../../components/Join/Join";
 export default function HomePage() {
@@ -7,7 +8,7 @@ export default function HomePage() {
     <>
       <Hero />
       <About />
-
+      <Popular/>
       <Join />
     </>
   );

@@ -1,4 +1,7 @@
+
 export default function ArticlesPage() {
     
-    return(<></>)
+    return (<>
+
+    </>)
 }

@@ -1,0 +1,40 @@
+
+
+.list {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+  list-style: none;
+}
+
+
+.item {
+  display: flex;
+}
+
+
+.item:nth-child(n + 4) {
+  display: none;
+}
+
+
+@media (min-width: 768px) {
+  .list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .item:nth-child(n + 4) {
+    display: flex;
+  }
+}
+
+
+@media (min-width: 1440px) {
+  .list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .item:nth-child(n + 4) {
+    display: none;
+  }
+}
