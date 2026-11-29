@@ -1,6 +1,5 @@
 import { useEffect } from "react";
 import { useDispatch, useSelector } from "react-redux";
-import { useNavigate } from "react-router-dom";
 import toast from "react-hot-toast";
 import {
   fetchArticles,
@@ -13,7 +12,7 @@ import style from "./Popular.module.css";
 
 export default function Popular() {
   const dispatch = useDispatch();
-  const navigate = useNavigate();
+  
   const articles = useSelector(selectArticles);
   const isLoading = useSelector(selectArticlesLoading);
   const error = useSelector(selectArticlesError);
@@ -44,7 +43,7 @@ export default function Popular() {
         <button
           type="button"
           className={style.moreBtn}
-          onClick={() => navigate("/articles")}
+         
         >
           Переглянути всі
         </button>
