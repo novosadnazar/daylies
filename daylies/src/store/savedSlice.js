@@ -1,7 +1,7 @@
 import { createSlice } from "@reduxjs/toolkit";
 
 const STORAGE_KEY = "daylies_saved";
-const EMPTY = []; 
+const EMPTY = [];
 
 const load = () => {
   try {
@@ -11,16 +11,21 @@ const load = () => {
   }
 };
 
-export const persistSaved = (byUser) =>
+export const persistSaved = (byUser) => {
   localStorage.setItem(STORAGE_KEY, JSON.stringify(byUser));
+};
 
 const savedSlice = createSlice({
   name: "saved",
-  initialState: { byUser: load() },
-  reducers: {
 
+  initialState: {
+    byUser: load(),
+  },
+
+  reducers: {
     toggleSaved(state, action) {
       const { userId, articleId } = action.payload;
+
       const list = state.byUser[userId] ?? [];
 
       state.byUser[userId] = list.includes(articleId)
@@ -31,7 +36,6 @@ const savedSlice = createSlice({
 });
 
 export const { toggleSaved } = savedSlice.actions;
-
 
 export const selectSavedIds = (state) =>
   state.saved.byUser[state.auth.user?.id] ?? EMPTY;
