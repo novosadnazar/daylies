@@ -1,0 +1,82 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background-color: rgba(0, 0, 0, 0.3);
+  font-family: "Inter", sans-serif;
+}
+
+.content {
+  position: relative;
+  width: 100%;
+  max-width: 560px;
+  padding: 56px 24px 32px;
+  border-radius: 20px;
+  background-color: #fbf5ff;
+  text-align: center;
+}
+
+.closeBtn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  font-size: 24px;
+  color: #000;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.closeBtn:hover {
+  color: #8000ff;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #000;
+}
+
+.message {
+  margin-top: 12px;
+  font-size: 16px;
+  color: #000;
+}
+
+.okBtn {
+  margin-top: 28px;
+  height: 44px;
+  padding: 0 32px;
+  border-radius: 8px;
+  background-color: #8000ff;
+  font-size: 16px;
+  font-weight: 500;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.okBtn:hover,
+.okBtn:focus-visible {
+  background-color: #6a00d6;
+}
+
+@media (min-width: 768px) {
+  .content {
+    padding: 72px 48px 48px;
+    border-radius: 24px;
+  }
+
+  .title {
+    font-size: 32px;
+  }
+}

@@ -1,0 +1,53 @@
+.page {
+  padding: 40px 48px 48px;
+  font-family: "Inter", sans-serif;
+}
+
+.page > div {
+  padding-inline: 16px;
+}
+
+.title {
+  margin-bottom: 24px;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 120%;
+  letter-spacing: -0.02em;
+  color: #000;
+}
+
+@media (min-width: 375px) {
+  .page > div {
+    padding-inline: 20px;
+  }
+}
+
+@media (min-width: 768px) {
+  .page {
+    padding-block: 48px 56px;
+  }
+
+  .page > div {
+    padding-inline: 32px;
+  }
+
+  .title {
+    margin-bottom: 32px;
+    font-size: 40px;
+  }
+}
+
+@media (min-width: 1440px) {
+  .page {
+    padding-block: 64px;
+  }
+
+  .page > div {
+    padding-inline: 64px;
+  }
+
+  .title {
+    margin-bottom: 40px;
+    font-size: 48px;
+  }
+}

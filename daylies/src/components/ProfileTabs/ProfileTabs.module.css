@@ -1,0 +1,44 @@
+.tabs {
+  display: flex;
+  width: 100%;
+  padding: 4px;
+  border-radius: 12px;
+  background-color: #f1deff;
+  font-family: "Inter", sans-serif;
+}
+
+.tab {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background-color: transparent;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 150%;
+  color: #000;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.tab:hover,
+.tab:focus-visible {
+  border-color: #9a00ff;
+}
+
+.tabActive {
+  background-color: #fbf5ff;
+  font-weight: 500;
+}
+
+@media (min-width: 768px) {
+  .tabs {
+    width: fit-content;
+  }
+
+  .tab {
+ 
+    padding-inline: 16px;
+  }
+}
