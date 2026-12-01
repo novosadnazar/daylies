@@ -1,10 +1,10 @@
-
 import { useEffect, useState } from "react";
 import { useSelector, useDispatch } from "react-redux";
 import { NavLink } from "react-router-dom";
 import { BsBookmark, BsBoxArrowRight, BsList, BsX } from "react-icons/bs";
 import { clearUser } from "../../store/authSlice";
 import { logout } from "../../api/auth";
+import ThemeToggle from "../ThemeToggle/ThemeToggle";
 import style from "./Header.module.css";
 
 const getNavLinkClass = ({ isActive }) =>
@@ -32,7 +32,6 @@ export default function Header() {
     setIsModalOpen(false);
     closeMenu();
   };
-
 
   useEffect(() => {
     if (!isMenuOpen && !isModalOpen) return;
@@ -113,7 +112,6 @@ export default function Header() {
       <div className={`container ${style.headerInner}`}>
         {logo}
 
-       
         <div className={style.headerRight}>
           <nav className={style.headerNav}>
             <NavLink to="/" end className={getNavLinkClass}>
@@ -143,10 +141,11 @@ export default function Header() {
             )}
           </nav>
 
+          <ThemeToggle />
+
           {isAuthenticated ? userBlock : authButtons}
         </div>
 
-    
         <div className={style.compactActions}>
           {isAuthenticated && (
             <NavLink
@@ -158,6 +157,8 @@ export default function Header() {
               Опублікувати історію
             </NavLink>
           )}
+
+          <ThemeToggle />
 
           <button
             type="button"
@@ -172,19 +173,21 @@ export default function Header() {
         </div>
       </div>
 
-    
       {isMenuOpen && (
         <div className={style.mobileMenu} id="mobile-menu">
           <div className={`container ${style.headerInner}`}>
             {logo}
-            <button
-              type="button"
-              className={style.burgerBtn}
-              onClick={closeMenu}
-              aria-label="Закрити меню"
-            >
-              <BsX />
-            </button>
+            <div className={style.compactActions}>
+              <ThemeToggle />
+              <button
+                type="button"
+                className={style.burgerBtn}
+                onClick={closeMenu}
+                aria-label="Закрити меню"
+              >
+                <BsX />
+              </button>
+            </div>
           </div>
 
           <nav className={style.mobileNav}>
@@ -241,7 +244,6 @@ export default function Header() {
           </div>
         </div>
       )}
-
 
       {isModalOpen && (
         <div

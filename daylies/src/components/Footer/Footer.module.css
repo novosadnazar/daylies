@@ -1,15 +1,11 @@
-
-
 .footer {
   padding-block: 32px;
-  background-color: #f1deff;
+  background-color: var(--surface);
 }
-
 
 .footer > div {
   padding-inline: 16px;
 }
-
 
 .box {
   display: grid;
@@ -27,7 +23,7 @@
   font-weight: 700;
   line-height: 130%;
   letter-spacing: -0.2px;
-  color: #000;
+  color: var(--text);
 }
 
 .footerSocial {
@@ -36,7 +32,7 @@
   justify-content: center;
   gap: 20px;
   font-size: 24px;
-  color: #000;
+  color: var(--text);
 }
 
 .footerSocial a {
@@ -46,7 +42,7 @@
 }
 
 .footerSocial a:hover {
-  color: #8000ff;
+  color: var(--accent-text);
 }
 
 .footerNav {
@@ -62,24 +58,24 @@
   font-size: 14px;
   font-weight: 400;
   line-height: 150%;
-  color: #000;
+  color: var(--text);
 }
 
 .footerNavLink:hover {
   border-radius: 8px;
-  border: 1px solid #000;
+  border: 1px solid var(--text);
 }
 
 .footerNavLink:focus {
   border-radius: 8px;
-  border: 1px solid #000;
-  background-color: #d8d8d8;
+  border: 1px solid var(--text);
+  background-color: var(--avatar-bg);
 }
 
 .footerLine {
   height: 1px;
   margin-block: 24px;
-  background-color: #d9d7de;
+  background-color: var(--btn-border);
 }
 
 .footerCopyrigting {
@@ -91,9 +87,8 @@
   font-size: 12px;
   font-weight: 400;
   line-height: 150%;
-  color: #000;
+  color: var(--text);
 }
-
 
 @media (min-width: 375px) {
   .footer {
@@ -117,7 +112,6 @@
   }
 }
 
-
 @media (min-width: 768px) {
   .footer {
     padding-block: 40px 48px;
@@ -127,7 +121,6 @@
     padding-inline: 32px;
   }
 
- 
   .box {
     grid-template-columns: minmax(0, 1fr) auto;
     grid-template-areas:
@@ -164,7 +157,6 @@
   }
 }
 
-
 @media (min-width: 1440px) {
   .footer {
     padding-block: 80px;
@@ -174,7 +166,6 @@
     padding-inline: 64px;
   }
 
- 
   .box {
     grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
     grid-template-areas: "logo social nav";

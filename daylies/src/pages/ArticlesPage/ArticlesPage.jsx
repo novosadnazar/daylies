@@ -15,7 +15,6 @@ import {
 import HabitsCardList from "../../components/HabitsCardList/HabitsCardList";
 import style from "./ArticlesPage.module.css";
 
-
 const FIRST_LIMIT_DESKTOP = 9;
 const FIRST_LIMIT_COMPACT = 8;
 const LOAD_MORE_STEP = 3;
@@ -24,7 +23,6 @@ const getFirstLimit = () =>
   window.matchMedia("(min-width: 1440px)").matches
     ? FIRST_LIMIT_DESKTOP
     : FIRST_LIMIT_COMPACT;
-
 
 const FILTERS = [
   { value: ALL_CATEGORIES, label: "Всі статті" },
@@ -47,13 +45,11 @@ export default function ArticlesPage() {
   const isLoading = useSelector(selectCatalogLoading);
   const error = useSelector(selectCatalogError);
 
-
   useEffect(() => {
     if (!isInitialized) {
       dispatch(fetchCatalog({ offset: 0, limit: getFirstLimit(), category }));
     }
   }, [dispatch, isInitialized, category]);
-
 
   useEffect(() => {
     if (error) toast.error(error);
@@ -63,7 +59,6 @@ export default function ArticlesPage() {
     if (value !== category) dispatch(setCategory(value));
   };
 
-  
   const handleLoadMore = () =>
     dispatch(
       fetchCatalog({ offset: items.length, limit: LOAD_MORE_STEP, category }),
@@ -96,7 +91,6 @@ export default function ArticlesPage() {
         )}
         <HabitsCardList articles={items} />
 
-     
         {items.length > 0 && hasMore && (
           <button
             type="button"

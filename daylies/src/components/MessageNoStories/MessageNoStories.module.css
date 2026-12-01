@@ -1,12 +1,12 @@
 .box {
   padding: 36px 20px;
   border-radius: 12px;
-  background-color: #f8f9fc;
+  background-color: var(--surface-soft);
   text-align: center;
 }
 
 .text {
   margin: 0;
   font-size: 16px;
-  color: #475467;
+  color: var(--text-muted);
 }

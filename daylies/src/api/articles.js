@@ -1,4 +1,3 @@
-
 const ARTICLES_URL = `${import.meta.env.BASE_URL}habits.json`;
 
 export const ARTICLES_PER_PAGE = 3;
@@ -105,7 +104,6 @@ const paginate = (list, { offset = 0, limit = ARTICLES_PER_PAGE } = {}) => {
   };
 };
 
-
 export const getSavedArticles = async ({
   savedIds = [],
   offset,
@@ -122,7 +120,6 @@ export const getSavedArticles = async ({
   return paginate(saved, { offset, limit });
 };
 
-
 export const getUserArticles = async ({ userId, offset, limit } = {}) => {
   const all = await loadAllArticles();
 
@@ -135,7 +132,6 @@ export const getUserArticles = async ({ userId, offset, limit } = {}) => {
 
   return paginate(own, { offset, limit });
 };
-
 
 export const createArticle = async ({
   title,
@@ -164,7 +160,6 @@ export const createArticle = async ({
   } catch {
     throw new Error("Не вдалося зберегти статтю");
   }
-
 
   allArticlesPromise = null;
 

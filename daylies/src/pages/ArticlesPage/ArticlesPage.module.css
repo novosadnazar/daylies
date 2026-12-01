@@ -1,10 +1,7 @@
-
-
 .articles {
   padding: 64px 48px;
   font-family: "Inter", sans-serif;
 }
-
 
 .articles > div {
   padding-inline: 16px;
@@ -17,9 +14,8 @@
   font-weight: 700;
   line-height: 120%;
   letter-spacing: -0.02em;
-  color: #000;
+  color: var(--text);
 }
-
 
 .filters {
   display: flex;
@@ -38,7 +34,7 @@
   font-size: 14px;
   font-weight: 400;
   line-height: 150%;
-  color: #000;
+  color: var(--text);
   cursor: pointer;
   transition: background-color 0.2s ease, border-color 0.2s ease;
 }
@@ -49,15 +45,14 @@
 }
 
 .filterBtnActive {
-  background-color: #ecf0e6;
+  background-color: var(--chip-active);
 }
 
 .status {
   padding-block: 24px;
   text-align: center;
-  color: #000;
+  color: var(--text);
 }
-
 
 .moreBtn {
   display: flex;
@@ -83,12 +78,10 @@
   background-color: #8000ff;
 }
 
-
 .moreBtn:disabled {
   opacity: 0.6;
   cursor: not-allowed;
 }
-
 
 @media (min-width: 375px) {
   .articles {
@@ -99,7 +92,6 @@
     padding-inline: 20px;
   }
 }
-
 
 @media (min-width: 768px) {
   .articles {
@@ -126,7 +118,6 @@
     font-size: 18px;
   }
 }
-
 
 @media (min-width: 1440px) {
   .articles {

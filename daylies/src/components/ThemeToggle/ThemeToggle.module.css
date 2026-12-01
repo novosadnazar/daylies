@@ -1,0 +1,21 @@
+.toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--btn-border);
+  border-radius: 50%;
+  background-color: var(--btn-bg);
+  font-size: 16px;
+  color: var(--text);
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.toggle:hover,
+.toggle:focus-visible {
+  border-color: #9a00ff;
+  background-color: var(--surface);
+}

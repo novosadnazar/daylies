@@ -3,7 +3,7 @@
   align-items: center;
   gap: 16px;
   font-family: "Inter", sans-serif;
-  color: #000;
+  color: var(--text);
 }
 
 .avatar {
@@ -18,7 +18,7 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background-color: #dcc9f1;
+  background-color: var(--surface-strong);
   font-size: 28px;
   font-weight: 700;
 }

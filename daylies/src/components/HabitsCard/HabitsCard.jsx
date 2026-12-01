@@ -19,7 +19,6 @@ export default function HabitsCard({ article }) {
   const handleView = () => navigate(`/articles/${article.id}`);
 
   const handleSave = () => {
-
     if (!isAuthenticated) {
       toast.error("Увійдіть, щоб зберегти статтю");
       navigate("/auth/login");
@@ -72,4 +71,3 @@ export default function HabitsCard({ article }) {
     </article>
   );
 }
-

@@ -42,7 +42,6 @@ const profileSlice = createSlice({
   name: "profile",
   initialState,
   reducers: {
-    
     setTab(state, action) {
       state.tab = action.payload;
       state.items = [];
@@ -62,7 +61,6 @@ const profileSlice = createSlice({
         const { items, hasMore, tab, offset } = action.payload;
         state.isLoading = false;
 
-  
         if (tab !== state.tab) return;
 
         if (!offset) {

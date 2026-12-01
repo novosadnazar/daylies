@@ -51,21 +51,21 @@
 .profileLink {
   display: inline-block;
   padding: 8px 14px;
-  border: 1px solid #d0d5dd;
+  border: 1px solid var(--border);
   border-radius: 6px;
-  background-color: #ffffff;
-  color: #101828;
+  background-color: var(--input-bg);
+  color: var(--text);
   font-size: 13px;
   text-decoration: none;
   transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
 .profileLink:hover {
-  background-color: #f9fafb;
-  border-color: #98a2b3;
+  background-color: var(--surface-soft);
+  border-color: var(--border-strong);
 }
 
 .empty {
   text-align: center;
-  color: #667085;
+  color: var(--text-muted);
 }

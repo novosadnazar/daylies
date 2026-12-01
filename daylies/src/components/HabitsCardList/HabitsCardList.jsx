@@ -1,4 +1,3 @@
-
 import HabitsCard from "../HabitsCard/HabitsCard";
 import style from "./HabitsCardList.module.css";
 

@@ -29,7 +29,6 @@ export const fetchAuthorProfile = createAsyncThunk(
         return rejectWithValue("Автора не знайдено");
       }
 
-      
       const byOwner = await getUserArticles({
         userId: author.id,
         offset: 0,
@@ -38,7 +37,6 @@ export const fetchAuthorProfile = createAsyncThunk(
 
       let authorArticles = byOwner.items;
 
-     
       if (authorArticles.length === 0 && author.name) {
         const allArticlesRes = await getArticles({
           page: 1,

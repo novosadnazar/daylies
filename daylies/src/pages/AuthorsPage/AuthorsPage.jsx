@@ -15,9 +15,9 @@ const LOAD_MORE_STEP = 4;
 
 const getInitialLimit = () => {
   if (typeof window === "undefined") return 12;
-  if (window.innerWidth >= 1280) return 12; 
-  if (window.innerWidth >= 768) return 9; 
-  return 6; 
+  if (window.innerWidth >= 1280) return 12;
+  if (window.innerWidth >= 768) return 9;
+  return 6;
 };
 
 export default function AuthorsPage() {

@@ -3,7 +3,7 @@
   width: 100%;
   padding: 4px;
   border-radius: 12px;
-  background-color: #f1deff;
+  background-color: var(--surface);
   font-family: "Inter", sans-serif;
 }
 
@@ -16,7 +16,7 @@
   font-size: 14px;
   font-weight: 400;
   line-height: 150%;
-  color: #000;
+  color: var(--text);
   white-space: nowrap;
   cursor: pointer;
   transition: background-color 0.2s ease, border-color 0.2s ease;
@@ -28,7 +28,7 @@
 }
 
 .tabActive {
-  background-color: #fbf5ff;
+  background-color: var(--bg);
   font-weight: 500;
 }
 
@@ -38,7 +38,6 @@
   }
 
   .tab {
- 
     padding-inline: 16px;
   }
 }

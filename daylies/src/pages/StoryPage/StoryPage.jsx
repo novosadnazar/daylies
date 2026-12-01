@@ -72,7 +72,6 @@ export default function StoryPage() {
     };
   }, [articleNumber]);
 
-  
   useEffect(() => {
     let isActive = true;
 
@@ -104,12 +103,10 @@ export default function StoryPage() {
     };
   }, [article]);
 
-
   const isSaved = article
     ? savedIds.some((id) => String(id) === String(article.id))
     : false;
 
-  
   const handleSave = () => {
     if (!isAuthenticated || !user?.id) {
       toast.error("Увійдіть, щоб зберегти статтю");
@@ -129,7 +126,6 @@ export default function StoryPage() {
     );
   };
 
- 
   if (isLoading) {
     return (
       <section className={style.page} aria-live="polite" aria-busy="true">
@@ -141,7 +137,6 @@ export default function StoryPage() {
     );
   }
 
- 
   if (error || !article) {
     return (
       <section className={style.page}>

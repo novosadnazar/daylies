@@ -40,7 +40,6 @@ const schema = Yup.object({
     .required("Обовʼязкове поле"),
 });
 
-
 const fileToDataUrl = (file) =>
   new Promise((resolve, reject) => {
     const url = URL.createObjectURL(file);
@@ -104,7 +103,6 @@ export default function CreateArticleForm() {
       dispatch(resetProfile());
       navigate(`/articles/${created.id}`);
     } catch (error) {
-   
       setErrorMessage(error.message || "Спробуйте ще раз пізніше");
       setSubmitting(false);
     }

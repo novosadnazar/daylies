@@ -14,7 +14,7 @@
 .status {
   padding-block: 24px;
   text-align: center;
-  color: #000;
+  color: var(--text);
 }
 
 .moreBtn {

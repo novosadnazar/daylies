@@ -16,7 +16,7 @@
   max-width: 560px;
   padding: 56px 24px 32px;
   border-radius: 20px;
-  background-color: #fbf5ff;
+  background-color: var(--bg);
   text-align: center;
 }
 
@@ -30,26 +30,26 @@
   width: 32px;
   height: 32px;
   font-size: 24px;
-  color: #000;
+  color: var(--text);
   cursor: pointer;
   transition: color 0.2s ease;
 }
 
 .closeBtn:hover {
-  color: #8000ff;
+  color: var(--accent-text);
 }
 
 .title {
   font-size: 24px;
   font-weight: 700;
   line-height: 1.2;
-  color: #000;
+  color: var(--text);
 }
 
 .message {
   margin-top: 12px;
   font-size: 16px;
-  color: #000;
+  color: var(--text);
 }
 
 .okBtn {

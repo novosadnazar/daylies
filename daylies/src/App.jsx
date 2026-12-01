@@ -16,7 +16,16 @@ import "./App.css";
 export default function App() {
   return (
     <>
-      <Toaster position="top-right" />
+      <Toaster
+        position="top-right"
+        toastOptions={{
+          style: {
+            background: "var(--surface)",
+            color: "var(--text)",
+            border: "1px solid var(--surface-border)",
+          },
+        }}
+      />
       <Routes>
         <Route path="/" element={<Layout />}>
           <Route index element={<HomePage />} />

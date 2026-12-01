@@ -2,7 +2,6 @@ import { useSelector } from "react-redux";
 import { useNavigate } from "react-router-dom";
 import style from "./Join.module.css";
 
-
 const PROFILE_PATH = "/profile";
 const REGISTER_PATH = "/auth/register";
 

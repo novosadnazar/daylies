@@ -1,7 +1,6 @@
 import { createSlice } from "@reduxjs/toolkit";
 import { getSessionUser } from "../api/auth";
 
-
 const sessionUser = getSessionUser();
 
 const initialState = {

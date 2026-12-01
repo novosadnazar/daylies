@@ -1,5 +1,3 @@
-
-
 import { useEffect } from "react";
 import { useDispatch, useSelector } from "react-redux";
 import toast from "react-hot-toast";
@@ -22,19 +20,16 @@ export default function Popular() {
   const isLoading = useSelector(selectArticlesLoading);
   const error = useSelector(selectArticlesError);
 
-  
   useEffect(() => {
     if (page === 0) {
       dispatch(fetchArticles(1));
     }
   }, [dispatch, page]);
 
-
   useEffect(() => {
     if (error) toast.error(error);
   }, [error]);
 
- 
   const handleLoadMore = () => dispatch(fetchArticles(page + 1));
 
   const isFirstLoading = isLoading && articles.length === 0;
@@ -47,7 +42,6 @@ export default function Popular() {
         {isFirstLoading && <p className={style.status}>Завантаження...</p>}
         <HabitsCardList articles={articles} />
 
-      
         {articles.length > 0 && hasMore && (
           <button
             type="button"

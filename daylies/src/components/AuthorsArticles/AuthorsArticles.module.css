@@ -24,7 +24,7 @@
   flex-direction: column;
   border-radius: 12px;
   overflow: hidden;
-  background-color: #f3e8ff;
+  background-color: var(--surface-soft);
 }
 
 .image {
@@ -43,7 +43,7 @@
 
 .category {
   font-size: 12px;
-  color: #667085;
+  color: var(--text-muted);
   margin-bottom: 6px;
 }
 
@@ -60,7 +60,7 @@
   justify-content: space-between;
   gap: 8px;
   font-size: 12px;
-  color: #475467;
+  color: var(--text-muted);
   margin-bottom: 14px;
 }
 
@@ -75,16 +75,16 @@
   display: block;
   text-align: center;
   padding: 8px 12px;
-  border: 1px solid #d0d5dd;
+  border: 1px solid var(--border);
   border-radius: 6px;
-  background-color: #ffffff;
-  color: #101828;
+  background-color: var(--input-bg);
+  color: var(--text);
   font-size: 13px;
   text-decoration: none;
   transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
 .readBtn:hover {
-  background-color: #f9fafb;
-  border-color: #98a2b3;
+  background-color: var(--surface-soft);
+  border-color: var(--border-strong);
 }

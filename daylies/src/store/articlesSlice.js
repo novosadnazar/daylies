@@ -1,8 +1,5 @@
-
-
 import { createAsyncThunk, createSlice } from "@reduxjs/toolkit";
 import { getArticles } from "../api/articles";
-
 
 export const fetchArticles = createAsyncThunk(
   "articles/fetchPage",
@@ -15,7 +12,6 @@ export const fetchArticles = createAsyncThunk(
     }
   },
   {
-
     condition: (_, { getState }) => !getState().articles.isLoading,
   },
 );
@@ -23,7 +19,7 @@ export const fetchArticles = createAsyncThunk(
 const initialState = {
   items: [],
   page: 0,
-  hasMore: true, 
+  hasMore: true,
   isLoading: false,
   error: null,
 };
@@ -41,7 +37,6 @@ const articlesSlice = createSlice({
       .addCase(fetchArticles.fulfilled, (state, action) => {
         const { items, page, hasMore } = action.payload;
 
-        
         const existingIds = new Set(state.items.map((article) => article.id));
         state.items.push(
           ...items.filter((article) => !existingIds.has(article.id)),
@@ -49,7 +44,7 @@ const articlesSlice = createSlice({
 
         state.page = page;
         state.isLoading = false;
-        
+
         state.hasMore = hasMore;
       })
       .addCase(fetchArticles.rejected, (state, action) => {
@@ -58,7 +53,6 @@ const articlesSlice = createSlice({
       });
   },
 });
-
 
 export const selectArticles = (state) => state.articles.items;
 export const selectArticlesPage = (state) => state.articles.page;

@@ -1,10 +1,7 @@
-
-
 .popular {
   padding-block: 32px;
   font-family: "Inter", sans-serif;
 }
-
 
 .popular > div {
   padding-inline: 16px;
@@ -16,13 +13,13 @@
   font-weight: 700;
   line-height: 120%;
   letter-spacing: -0.02em;
-  color: #000;
+  color: var(--text);
 }
 
 .status {
   padding-block: 24px;
   text-align: center;
-  color: #000;
+  color: var(--text);
 }
 
 .moreBtn {
@@ -49,7 +46,6 @@
   background-color: #8000ff;
 }
 
-
 @media (min-width: 375px) {
   .popular {
     padding-block: 40px;
@@ -64,7 +60,6 @@
     font-size: 28px;
   }
 }
-
 
 @media (min-width: 768px) {
   .popular {
@@ -84,7 +79,6 @@
   }
 }
 
-
 @media (min-width: 1440px) {
   .popular {
     padding-block: 64px;
@@ -100,7 +94,6 @@
     letter-spacing: -0.48px;
   }
 }
-
 
 .moreBtn:disabled {
   opacity: 0.6;

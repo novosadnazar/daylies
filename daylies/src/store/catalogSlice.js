@@ -1,7 +1,6 @@
 import { createAsyncThunk, createSlice } from "@reduxjs/toolkit";
 import { ALL_CATEGORIES, getArticles } from "../api/articles";
 
-
 export const fetchCatalog = createAsyncThunk(
   "catalog/fetch",
   async ({ offset, limit, category }, { rejectWithValue }) => {
@@ -17,7 +16,7 @@ export const fetchCatalog = createAsyncThunk(
 const initialState = {
   items: [],
   hasMore: true,
-  isInitialized: false, 
+  isInitialized: false,
   category: ALL_CATEGORIES,
   isLoading: false,
   error: null,
@@ -27,7 +26,6 @@ const catalogSlice = createSlice({
   name: "catalog",
   initialState,
   reducers: {
-  
     setCategory(state, action) {
       state.category = action.payload;
       state.items = [];
@@ -45,10 +43,8 @@ const catalogSlice = createSlice({
         const { items, hasMore, category } = action.payload;
         state.isLoading = false;
 
-      
         if (category !== state.category) return;
 
-       
         const existingIds = new Set(state.items.map((article) => article.id));
         state.items.push(
           ...items.filter((article) => !existingIds.has(article.id)),

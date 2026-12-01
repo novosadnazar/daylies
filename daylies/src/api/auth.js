@@ -1,5 +1,3 @@
-
-
 const USERS_KEY = "daylies_users";
 const SESSION_KEY = "daylies_session";
 
@@ -12,7 +10,6 @@ const read = (key, fallback) => {
 };
 
 const write = (key, value) => localStorage.setItem(key, JSON.stringify(value));
-
 
 const withoutPassword = ({ password, ...user }) => user;
 

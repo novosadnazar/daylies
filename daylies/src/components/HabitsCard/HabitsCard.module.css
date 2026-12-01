@@ -1,16 +1,13 @@
-
-
 .card {
   display: flex;
   flex-direction: column;
   width: 100%;
   overflow: hidden;
   border-radius: 20px;
-  background-color: #f1deff;
-  color: #000;
+  background-color: var(--surface);
+  color: var(--text);
   font-family: "Inter", sans-serif;
 }
-
 
 .image {
   display: block;
@@ -76,10 +73,10 @@
 .viewBtn,
 .saveBtn {
   height: 48px;
-  border: 1px solid #c9b2e3;
+  border: 1px solid var(--surface-border);
   border-radius: 8px;
-  background-color: #dcc9f1;
-  color: #000;
+  background-color: var(--surface-strong);
+  color: var(--text);
   cursor: pointer;
   transition: background-color 0.2s ease, border-color 0.2s ease,
     color 0.2s ease;
@@ -106,13 +103,12 @@
 .saveBtn:hover,
 .saveBtn:focus-visible {
   border-color: #9a00ff;
-  background-color: #e9d6fb;
+  background-color: var(--surface-hover);
 }
 
 .saveBtnActive {
-  color: #8000ff;
+  color: var(--accent-text);
 }
-
 
 @media (min-width: 375px) {
   .body {
@@ -120,13 +116,11 @@
   }
 }
 
-
 @media (min-width: 768px) {
   .card {
     border-radius: 16px;
   }
 }
-
 
 @media (min-width: 1440px) {
   .category,
