@@ -1,0 +1,23 @@
+.section {
+  padding: 36px 16px 64px;
+}
+
+.container {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.heading {
+  margin: 32px 0 24px;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.status,
+.error {
+  margin: 16px 0;
+}
+
+.error {
+  color: #d92d20;
+}

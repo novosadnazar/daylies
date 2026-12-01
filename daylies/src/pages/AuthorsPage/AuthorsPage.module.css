@@ -1,0 +1,45 @@
+.section {
+  padding: 40px 16px 64px;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.title {
+  margin: 0 0 32px;
+  text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.loadMoreBtn {
+  display: block;
+  margin: 36px auto 0;
+  padding: 10px 22px;
+  border: none;
+  border-radius: 8px;
+  background-color: #9b5de5;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.loadMoreBtn:hover:not(:disabled) {
+  opacity: 0.92;
+}
+
+.loadMoreBtn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.error {
+  text-align: center;
+  color: #d92d20;
+  margin-bottom: 24px;
+}
