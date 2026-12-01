@@ -2,73 +2,73 @@
   {
     "id": "1",
     "name": "Анастасія Олійник",
-    "avatar": "avatars/anastasiia-oliinyk.webp",
+    "avatar": "https://api.dicebear.com/9.x/avataaars/svg?seed=Anastasiia",
     "bio": "Пишу про ранкові ритуали та м'який старт дня. Вірю, що гарний ранок починається ввечері."
   },
   {
     "id": "2",
     "name": "Назар Ткаченко",
-    "avatar": "avatars/nazar-tkachenko.webp",
+    "avatar": "https://api.dicebear.com/9.x/avataaars/svg?seed=Nazar",
     "bio": "Цікавлюся здоровими звичками в офісному житті: вода, рух, перерви та уважність до себе."
   },
   {
     "id": "3",
     "name": "Єва Бондаренко",
-    "avatar": "avatars/yeva-bondarenko.webp",
+    "avatar": "https://api.dicebear.com/9.x/avataaars/svg?seed=Yeva",
     "bio": "Веду щоденник подяки вже кілька років. Ділюся практиками, які допомагають зупинитися й помітити хороше."
   },
   {
     "id": "4",
     "name": "Дмитро Романенко",
-    "avatar": "avatars/dmytro-romanenko.webp",
+    "avatar": "https://api.dicebear.com/9.x/avataaars/svg?seed=Dmytro",
     "bio": "Медитую щодня й пишу про спокій, фокус та баланс між роботою і відпочинком."
   },
   {
     "id": "5",
     "name": "Олександра Бондаренко",
-    "avatar": "avatars/oleksandra-bondarenko.webp",
+    "avatar": "https://api.dicebear.com/9.x/avataaars/svg?seed=Oleksandra",
     "bio": "Люблю книжки, чай і повільні вечори. Розповідаю, як будувати звички, що надовго."
   },
   {
     "id": "6",
     "name": "Олександр Шевчук",
-    "avatar": "avatars/oleksandr-shevchuk.webp",
+    "avatar": "https://api.dicebear.com/9.x/avataaars/svg?seed=Oleksandr",
     "bio": "Працюю в ІТ і шукаю способи берегти енергію та увагу. Пишу про продуктивність без вигорання."
   },
   {
     "id": "7",
     "name": "Софія Мельник",
-    "avatar": "avatars/sofiia-melnyk.webp",
+    "avatar": "https://api.dicebear.com/9.x/avataaars/svg?seed=SofiiaM",
     "bio": "Дослідниця дрібних щоденних радощів. Пишу про планування, прогулянки й особисті ритуали."
   },
   {
     "id": "8",
     "name": "Дарина Ковальчук",
-    "avatar": "avatars/daryna-kovalchuk.webp",
+    "avatar": "https://api.dicebear.com/9.x/avataaars/svg?seed=Daryna",
     "bio": "Допомагаю будувати здорове харчування без суворих правил, маленькими кроками."
   },
   {
     "id": "9",
     "name": "Владислав Поліщук",
-    "avatar": "avatars/vladyslav-polishchuk.webp",
+    "avatar": "https://api.dicebear.com/9.x/avataaars/svg?seed=Vladyslav",
     "bio": "Люблю гори та активний відпочинок. Пишу про фізичні звички й дисципліну, яка приносить задоволення."
   },
   {
     "id": "10",
     "name": "Поліна Романенко",
-    "avatar": "avatars/polina-romanenko.webp",
+    "avatar": "https://api.dicebear.com/9.x/avataaars/svg?seed=Polina",
     "bio": "Поєдную творчість і самоусвідомленість. Ділюся простими вправами для спокою та натхнення."
   },
   {
     "id": "11",
     "name": "Софія Ковальчук",
-    "avatar": "avatars/sofiia-kovalchuk.webp",
+    "avatar": "https://api.dicebear.com/9.x/avataaars/svg?seed=SofiiaK",
     "bio": "Щоранку роблю зарядку та вчу інших додавати рух у звичайний день без зайвого напруження."
   },
   {
     "id": "12",
     "name": "Іван Ковальчук",
-    "avatar": "avatars/ivan-kovalchuk.webp",
+    "avatar": "https://api.dicebear.com/9.x/avataaars/svg?seed=Ivan",
     "bio": "Тримаю баланс між роботою та природою. Пишу про фінанси, час і звички, що дають свободу."
   }
 ]
