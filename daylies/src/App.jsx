@@ -10,6 +10,7 @@ import AuthorsPage from "./pages/AuthorsPage/AuthorsPage";
 import PublicAuthorPage from "./pages/PublicAuthorPage/PublicAuthorPage";
 import ProfilePage from "./pages/ProfilePage/ProfilePage";
 import NewArticlePage from "./pages/NewArticlePage/NewArticlePage";
+import PageNotFound from "./pages/PageNotFound/PageNotFound";
 
 import "./App.css";
 
@@ -36,6 +37,7 @@ export default function App() {
           <Route path="authors/:authorId" element={<PublicAuthorPage />} />
           <Route path="profile" element={<ProfilePage />} />
           <Route path="new-article" element={<NewArticlePage />} />
+          <Route path="*" element={<PageNotFound />} />
         </Route>
       </Routes>
     </>

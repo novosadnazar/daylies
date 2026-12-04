@@ -1,0 +1,19 @@
+.title{
+text-align: center;
+font-size: 50px;
+}
+.titleError{
+text-align: center;
+font-size: 25px;
+}
+
+.textError{
+text-align: center;
+font-size: 20px;
+}
+
+.linkError{
+display: flex;
+justify-content: center;
+align-items: center;
+}
